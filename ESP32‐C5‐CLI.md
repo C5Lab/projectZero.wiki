@@ -1,4 +1,4 @@
-![Cyber CLI](Gfx/cyberpunk-banner.png)
+<img width="1024" height="320" alt="cyberpunk-banner" src="https://github.com/user-attachments/assets/c05ece60-3eae-4cda-9391-f18aaea51b0a" />
 
 # 🔶 **ESP32-C5 CLI & Command Reference** 🔶
 
