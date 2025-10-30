@@ -22,6 +22,6 @@
 - Wardriving GPS fix monitor
 - Sniffer activity UI
 
-> All screens feature cyberpunk neon, high contrast, and stylized icons.
+> All screens feature cyberpunk neon, high contrast, and stylized icons ;).
 
 ---
