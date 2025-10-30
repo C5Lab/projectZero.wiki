@@ -1,8 +1,5 @@
-<!-- Banner image recommendation:
-Upload a banner titled cyberpunk-banner.png and place it at the top of each .md file. Prefer transparent or neon-styled cyberpunk banners with colors #ff9800 (orange), #ffffff (white), #666666 (dark gray).
--->
+<img width="1024" height="320" alt="cyberpunk-banner" src="https://github.com/user-attachments/assets/c05ece60-3eae-4cda-9391-f18aaea51b0a" />
 
-![ProjectZero — Cyberpunk Banner](Gfx/cyberpunk-banner.png)
 
 # 🕸️ **ProjectZero** — *Welcome to the Cyberpunk Network Ops Hub* 🕸️
 
