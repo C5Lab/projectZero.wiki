@@ -2,6 +2,14 @@
 
 # 🟧 **Evil Twin Attack — The Doppelgänger Protocol** 🟧
 
+### Why do you need this?
+
+Some good long passwords are really hard to crack by just a brute force. It’s way more effective to make network owner think the router does not work because it needs upgrade and convince him to enter the password on your own page. 
+
+This attack will attack original network and create a new network with the same name as attacked one. When owner connects, will be prompted to enter a password to upgrade router.
+
+Extra feature: If the owner reboots the router frustrated by the deauth attacks, it may start on different channel. Therefore networks are scanned every few minutes to detect if channel has been changed.  
+
 ### How it works:
 - User will run Scan Networks 
 - Next, user will select networks
