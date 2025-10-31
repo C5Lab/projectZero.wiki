@@ -3,15 +3,17 @@
 # 🟧 **Evil Twin Attack — The Doppelgänger Protocol** 🟧
 
 ### How it works:
-- Scan and select networks. 
-- Clone SSID (first selected).
-- Deploy captive portal using SD HTML.
-- Capture and validate passwords. 
-- Success: deauth stops, credentials logged (`EVILTWIN.TXT`).
+- User will run Scan Networks 
+- Next, user will select networks
+— Order is important, the first network gives name to the Evil Twin, other selected networks are just deauthenticated 
+- New clone network is created, its SSID is based on the first selected network with invisible character appended to avoid IPhone SSIDs names grouping 
+- When a victim connects to the Evil Twin cloned network, will be redirected to a captive portal using SD HTML file which typically looks like a Router Upgrade page asking for password.
+- Entered password will be captured and validated (this stops deauth process for a few seconds and tries to connect to the original network). 
+- In case of successful connection: deauth stops, credentials are logged to a file on SD card(`EVILTWIN.TXT`) and presented on flipper screen.
 
 ---
 
-**Workflow:**
+**CLI Workflow:**
 
 1. `scan_networks`
 2. `select_networks 1 2`
