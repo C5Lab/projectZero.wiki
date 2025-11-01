@@ -19,7 +19,7 @@ A tool for hackers, thinkers and cyberpunks.
 |:----:|--------------------|---------------------------------------------------------------------|
 | ⚡️   | Deauthentication   | Multi-channel, 5GHz support, ultra-fast.                            |
 | 👾   | Evil Twin          | Captive portal, credential capture, verify-password, Flipper app.    |
-| 👾   | Ad-hoc portal      | Captive portal on the go with credential capture.                    |
+| 👾   | Phishing portal    | Captive portal on the go with credentials capture.                   |
 | 🔥   | WPA3 SAE Overflow  | DDoS for routers, commit frame flood, kills new connections.         |
 | 📡   | Wardriving         | GPS, SD logging, WiGLE format, auto network discovery.               |
 | 🛰️   | Sniffer            | Passive listener: AP ⇄ STA, probes, connection insight.              |
@@ -31,8 +31,8 @@ A tool for hackers, thinkers and cyberpunks.
 
 ## 🟧 **Quick Navigation**
 
-| 🏠 Home | [ESP32-C5 CLI](./ESP32-C5-CLI) | [Evil Twin](./Evil_Twin) | [WPA3 SAE Overflow](./WPA3_SAE_Overflow) | [Wardriving](./Wardriving) | [Sniffer](./Sniffer) | [Blackout & SnifferDog](./Blackout_SnifferDog) | [Whitelist](./Whitelist) | [Karma Attack](./KarmaAttack) | [Flashing](./Flashing) | [Flipper Zero](./FlipperZero) | [FAQ](./FAQ) |
-|:-------:|:------------------------------:|:------------------------:|:-----------------------------------------:|:--------------------------:|:-------------------:|:-----------------------------:|:------------:|:---------------------:|:--------------:|:-------------------------:|:-------:|
+| 🏠 Home | [ESP32-C5 CLI](./ESP32-C5-CLI) | [Evil Twin](./Evil_Twin) | [Evil Twin](./Evil_Twin) | [WPA3 SAE Overflow](./WPA3_SAE_Overflow) | [Wardriving](./Wardriving) | [Sniffer](./Sniffer) | [Blackout & SnifferDog](./Blackout_SnifferDog) | [Whitelist](./Whitelist) | [Karma Attack](./KarmaAttack) | [Flashing](./Flashing) | [Flipper Zero](./FlipperZero) | [FAQ](./FAQ) |
+|:-------:|:------------------------------:|:------------------------:|:------------------------:|:-----------------------------------------:|:--------------------------:|:-------------------:|:-----------------------------:|:------------:|:---------------------:|:--------------:|:-------------------------:|:-------:|
 
 ---
 
