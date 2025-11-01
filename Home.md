@@ -19,6 +19,7 @@ A tool for hackers, thinkers and cyberpunks.
 |:----:|--------------------|---------------------------------------------------------------------|
 | ⚡️   | Deauthentication   | Multi-channel, 5GHz support, ultra-fast.                            |
 | 👾   | Evil Twin          | Captive portal, credential capture, verify-password, Flipper app.    |
+| 👾   | Ad-hoc portal      | Captive portal on the go with credential capture.                    |
 | 🔥   | WPA3 SAE Overflow  | DDoS for routers, commit frame flood, kills new connections.         |
 | 📡   | Wardriving         | GPS, SD logging, WiGLE format, auto network discovery.               |
 | 🛰️   | Sniffer            | Passive listener: AP ⇄ STA, probes, connection insight.              |
