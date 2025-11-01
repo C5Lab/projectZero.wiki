@@ -10,5 +10,7 @@ When victim connects, operator will see entered credentials on the flipper scree
 # CLI workflow
 
 list_sd
+
 select_html <number>
+
 start_portal <SSID>
