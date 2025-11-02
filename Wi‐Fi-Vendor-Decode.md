@@ -1,5 +1,3 @@
-## Wi-Fi Vendor Decode
-
 - Adds manufacturer names to scan results by matching each BSSID’s OUI against a compact vendor table. Results appear in the ESP32 console CSV output and (optionally) beneath each target entry in the Flipper UI.
 - Requires a curated binary table at `/sdcard/lab/oui_wifi.bin`. Generate or refresh it whenever `oui.txt` changes:
   1. Download the latest `oui.txt` from [IEEE Standards](https://standards-oui.ieee.org/oui/oui.txt) and place it in the repository root.
