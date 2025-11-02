@@ -6,7 +6,7 @@
 
 ## Blackout Attack
 
-Unleash chaos on all detected networks — cyclical deauth every 5 minutes for full area blackout.
+Unleash chaos on all detected networks — send constant deauth loop to all the networks around you. Periodic re-scan is triggered every 5 minutes for full area blackout.
 
 **Command:**  
 ```bash
@@ -18,7 +18,7 @@ start_blackout
 ## Sniffer Dog Attack
 
 The persistent hunter:  
-Listens for connections and automatically deauths any device detected.
+Listens for traffic between AP and devices; when detected direct deauths is sent directly to the device. This is softer than blackout and creates uncertainty about the devices rather than the network. 
 
 **Command:**  
 ```bash
