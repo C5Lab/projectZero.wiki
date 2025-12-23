@@ -14,9 +14,10 @@ Using the dedicated web flasher, you can **flash the ESP32-C5 firmware _and_ upd
 
 1. Open the web flasher:
    https://c5lab.github.io/projectZero/
-2. Click "Connect".
-3. Select the correct serial port.
-4. Click **Flash** and wait for the process to complete.
+2. Open GPIO > USB-UART bridge on your Flipper
+3. On ESP32C5 - press and hold BOOT button, next once press RESET button, then release BOOT button.
+4. Click "Connect" and select the correct serial port.
+5. Click **Flash** and wait for the process to complete.
 
 Once finished, your board is ready to use.
 
