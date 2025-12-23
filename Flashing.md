@@ -2,6 +2,28 @@
 
 # 🛠️ **Flashing ESP32-C5 — Activate Your Gear** 🛠️
 
+## ⚡ Option A — Quick Flash (Dedicated Web Flasher)
+
+**Fastest and simplest method**
+
+Using the dedicated web flasher, you can **flash the ESP32-C5 firmware _and_ update the Flipper application directly from your browser**.
+
+[[/// WEB FLASHER ///](url)](https://c5lab.github.io/projectZero/)
+
+### Steps
+
+1. Open the web flasher:
+   https://c5lab.github.io/projectZero/
+2. Click "Connect".
+3. Select the correct serial port.
+4. Click **Flash** and wait for the process to complete.
+
+Once finished, your board is ready to use.
+
+---
+
+## 🧰 Option B — Manual Flash (Local Script)
+
 ---
 
 ## Setup Instructions
@@ -18,7 +40,8 @@ python flash_board.py
 
 ---
 
-**Pro tip:**  
-Use a neon-accented USB cable for true cyberpunk vibes.
+** ⚠️ Pro tip:**  
+> A USB cable with **data transmission support** is required (charging-only cables will not work).  
+> For best compatibility, **Google Chrome is the recommended browser**.
 
 ---
