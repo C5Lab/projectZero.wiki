@@ -8,7 +8,7 @@
 
 Using the dedicated web flasher, you can **flash the ESP32-C5 firmware _and_ update the Flipper application directly from your browser**.
 
-[[/// WEB FLASHER ///](url)](https://c5lab.github.io/projectZero/)
+👉 **[WEB FLASHER](https://c5lab.github.io/projectZero/)**
 
 ### Steps
 
