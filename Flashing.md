@@ -46,3 +46,16 @@ python flash_board.py
 > For best compatibility, **Google Chrome is the recommended browser**.
 
 ---
+One click
+| URL | Description |
+| --- | --- |
+| https://c5lab.github.io/projectZero/janos_flash.html | JanOS flasher, default branch = main. |
+| https://c5lab.github.io/projectZero/janos_flash.html?branch=dev | JanOS flasher, branch preset to Development. |
+| https://c5lab.github.io/projectZero/janos_flash.html?branch=development | JanOS flasher, branch preset to Development. |
+| https://c5lab.github.io/projectZero/janos_flash.html?branch=dev&auto=1 | JanOS flasher, auto‑flash after you click Connect and pick a COM port. |
+| https://c5lab.github.io/projectZero/flipper_fap.html | FAP uploader, default branch = main, track = Momentum. |
+| https://c5lab.github.io/projectZero/flipper_fap.html?branch=dev | FAP uploader, branch preset to Development. |
+| https://c5lab.github.io/projectZero/flipper_fap.html?FapOS=Momentum | FAP uploader, track preset to Momentum. |
+| https://c5lab.github.io/projectZero/flipper_fap.html?FapOS=Momentum%20Dev | FAP uploader, track preset to Momentum Dev. |
+| https://c5lab.github.io/projectZero/flipper_fap.html?FapOS=Unleashed | FAP uploader, track preset to Unleashed. |
+| https://c5lab.github.io/projectZero/flipper_fap.html?branch=dev&FapOS=Momentum&auto=1 | FAP uploader, Development branch + Momentum + auto‑upload after you click Connect and pick a COM port. |
