@@ -63,10 +63,19 @@ start_sniffer_noscan
 show_probes
 ```
 
-7. Finally uou can wipe sniffer results:
+7. Finally you can wipe sniffer results:
 ```bash
+stop
 clear_sniffer_results
 ```
+
+8. You can also kick out one of the stations:
+```bash
+select_networks N
+select_stations MAC
+start_deauth
+```
+
 
 ---
 
