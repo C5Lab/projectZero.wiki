@@ -33,10 +33,9 @@ Interface and control workflow depend on your selected hardware path.
 
 ## 🧭 Wiki Navigation
 
-- ⚔️ **[Attacks](Attacks)** – detailed attack documentation
+- ⚔️ **[Attacks](Attacks)** – all attacks in one place
 - ⚙️ **[ESP32-C5 CLI](ESP32-C5-CLI)** – command-line workflow and control
 - 🔌 **[Flashing](Flashing)** – firmware installation & setup
-- 📱 **[Flipper Zero](https://c5lab.github.io/projectZero/)** – companion workflow and controls
 - ❓ **[FAQ](FAQ)** – common issues and troubleshooting
 
 ---
