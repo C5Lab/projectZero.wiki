@@ -31,6 +31,18 @@ Interface and control workflow depend on your selected hardware path.
 
 ---
 
+## 💾 SD Card Files
+
+<img width="562" height="180" alt="Zrzut ekranu 2026-03-22 o 11 11 58" src="https://github.com/user-attachments/assets/99667a89-bbd3-4163-abd7-e13fe8c8dfdf" />
+
+- `htmls/` – captive portal HTML templates used by Evil Twin / Portal / Rogue AP flows.
+- `whitelist.txt` – networks listed here are skipped during Wi-Fi attacks.
+- `ssids.txt` – SSID name list used by Beacon Spam menu mode.
+- `oui_wifi.bin` – vendor database package used for Wi-Fi vendor decode.
+- `wpa-sec.txt` – stored WPA-SEC API key used for handshake uploads.
+
+---
+
 ## 🧭 Wiki Navigation
 
 - ⚔️ **[Attacks](Attacks)** – all attacks in one place
