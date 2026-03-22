@@ -27,7 +27,7 @@ Interface and control workflow depend on your selected hardware path.
 | 🛰️ | **[Sniffer](Sniffer)** | Passive listener: AP ⇄ STA, probes, connection insight |
 | 🕵️ | **[Blackout / SnifferDog](Blackout-SnifferDog)** | Persistent chaos mode, probe hunting |
 | 🦾 | **[Karma Attack](Karma-Attack)** | Clone probe requests, automated social engineering |
-| 📁 | **[PCAP Capture](PCAP-Capture)** | Radio/network packet capture to SD card for later analysis |
+| 📁 | **[MITM](MITM)** | Radio/network packet capture to SD card for later analysis |
 
 ---
 
