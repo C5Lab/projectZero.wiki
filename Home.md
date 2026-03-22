@@ -1,7 +1,7 @@
 # ProjectZero – ESP32-C5 + Flipper Zero Edition
 is an offensive and research framework for ESP32-C5 with optional Flipper Zero integration.
 
-![IMG_5761](https://github.com/user-attachments/assets/9ce8e9da-b5d2-4a2b-9d19-df5fb7c30433)
+<img src="https://github.com/user-attachments/assets/9ce8e9da-b5d2-4a2b-9d19-df5fb7c30433" alt="IMG_5761" width="35%" />
 
 > **Hybrid Wi-Fi Offensive & Research Framework**  
 > Evil Twin • WPA3 SAE Overflow • Handshake Capture • Beacon Spam • Wardriving • Sniffer • Karma  
