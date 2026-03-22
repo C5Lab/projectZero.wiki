@@ -3,10 +3,6 @@
 
 # 🚗 **Wardriving** 🚗
 
----
-
-## Objective
-
 Drive through the city. Discover, map, and log every available network.  
 GPS-based logging in **WiGLE** format for net explorers and analysts.
 
