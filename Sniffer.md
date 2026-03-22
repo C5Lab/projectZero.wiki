@@ -14,7 +14,7 @@
 
 ---
 
-## 🟧 Usage Steps
+## Commands Workflow
 
 0. You can start by scanning networks yourself:
 ```bash
@@ -37,39 +37,39 @@ start_sniffer_noscan
 show_sniffer_results
 ```
 
-2. At any stage, you can pause sniffing without losing your results:  
+3. At any stage, you can pause sniffing without losing your results:
 ```bash
 stop
 ```
 
-3. Now, you can narrow (zoom) your sniffing to one network:  
+4. Narrow (zoom) sniffing to one network:
 ```bash
 select_networks N
 ```
 
-4. And now you can resume sniffing on this selected network only which is way faster and more precise:
+5. Resume sniffing only on selected network:
 ```bash
 start_sniffer
 ```
 
-5. Next, you may want to return to sniffing of the all previously found networks without rescanning:
+6. Return to sniffing all previously found networks:
 ```bash
 unselect_networks
 start_sniffer_noscan
 ```
 
-6. Show probe requests:  
+7. Show probe requests:
 ```bash
 show_probes
 ```
 
-7. Finally you can wipe sniffer results:
+8. Wipe sniffer results:
 ```bash
 stop
 clear_sniffer_results
 ```
 
-8. You can also kick out one of the stations:
+9. Optional: kick out one station (targeted deauth):
 ```bash
 select_networks N
 select_stations MAC
