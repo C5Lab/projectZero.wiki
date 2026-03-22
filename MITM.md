@@ -16,8 +16,25 @@ Always follow local law and authorized scope.
 
 ## Commands Workflow
 
-1. start:
+1. Choose capture mode:
 ```bash
-start_mitm
+start_pcap radio
 ```
-
+2. Optional net-mode capture (requires Wi-Fi connection):
+```bash
+wifi_connect <SSID> <PASSWORD>
+start_pcap net
+```
+3. Monitor capture status:
+```text
+PCAP radio capture started -> /sdcard/lab/pcaps/sniff_N.pcap
+PCAP net capture started -> /sdcard/lab/pcaps/sniff_N.pcap
+```
+4. Stop capture:
+```bash
+stop
+```
+5. Confirm saved file:
+```text
+PCAP saved: /sdcard/lab/pcaps/sniff_N.pcap (N frames, M drops)
+```

@@ -16,24 +16,25 @@ Use only on networks you own or are authorized to test.
 
 ## Commands Workflow
 
-1. Scan and select targets:
+1. Prepare targets:
 ```bash
 scan_networks
 select_networks 1 2
 ```
-2. Start attack:
+2. Optional: switch to targeted client mode:
 ```bash
-start_deauth
-```
-3. Stop attack:
-```bash
-stop
-```
-4. Optional targeted mode (specific client MACs):
-```bash
-select_networks 1
 select_stations AA:BB:CC:DD:EE:FF
+```
+3. Start attack:
+```bash
 start_deauth
+```
+4. Stop attack:
+```bash
 stop
+```
+5. Optional cleanup:
+```bash
 unselect_stations
+unselect_networks
 ```

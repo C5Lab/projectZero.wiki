@@ -16,64 +16,44 @@
 
 ## Commands Workflow
 
-0. You can start by scanning networks yourself:
+1. Prepare network list (optional but recommended):
 ```bash
 scan_networks
 ```
- - this grabs a list of networks into memory
-
-1a. Start sniffer witch will scan networks first :  
+2. Start sniffing:
 ```bash
 start_sniffer
-```
-
-1b. Alternatively, if you have scanned networks first (0), you can claim sniff without a scan:
-```bash
+# or, if scan was already done:
 start_sniffer_noscan
 ```
-
-2. At any stage, you can print most recent sniffer results:
+3. Monitor collected data:
 ```bash
 show_sniffer_results
+show_probes
 ```
-
-3. At any stage, you can pause sniffing without losing your results:
-```bash
-stop
-```
-
-4. Narrow (zoom) sniffing to one network:
+4. Optional focus mode (single target):
 ```bash
 select_networks N
-```
-
-5. Resume sniffing only on selected network:
-```bash
 start_sniffer
 ```
-
-6. Return to sniffing all previously found networks:
+5. Return to all discovered networks:
 ```bash
 unselect_networks
 start_sniffer_noscan
 ```
-
-7. Show probe requests:
-```bash
-show_probes
-```
-
-8. Wipe sniffer results:
+6. Stop and optional cleanup:
 ```bash
 stop
 clear_sniffer_results
 ```
-
-9. Optional: kick out one station (targeted deauth):
+7. Optional targeted deauth workflow:
 ```bash
+stop
 select_networks N
-select_stations MAC
+select_stations AA:BB:CC:DD:EE:FF
 start_deauth
+stop
+unselect_stations
 ```
 
 

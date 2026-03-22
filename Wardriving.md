@@ -10,15 +10,23 @@ GPS-based logging in **WiGLE** format for net explorers and analysts.
 
 ## Commands Workflow
 
-1. Standard wardrive:
+1. Start wardrive mode:
 ```bash
 start_wardrive
+# or
+start_wardrive_promisc
 ```
-2. Wait for GPS lock and logging messages:
+2. Monitor GPS and logging output:
 ```text
 Waiting for GPS fix...
 GPS fix obtained: ...
 Logged N networks to /sdcard/lab/wardrives/...
+GPS fix lost! Pausing wardrive...
+GPS fix recovered: ... Resuming wardrive.
+```
+3. Stop wardrive:
+```bash
+stop
 ```
 
 ---

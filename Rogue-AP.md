@@ -16,12 +16,12 @@ Deploy only with explicit authorization.
 
 ## Commands Workflow
 
-1. Select captive portal HTML:
+1. Prepare captive portal HTML:
 ```bash
 list_sd
 select_html 1
 ```
-2. Start rogue AP:
+2. Start Rogue AP:
 ```bash
 start_rogueap FreeAirportWiFi 12345678
 ```
@@ -31,7 +31,7 @@ AP: Client connected - MAC: ...
 Password: ...
 Portal data saved to portals.txt
 ```
-4. Stop rogue AP:
+4. Stop Rogue AP:
 ```bash
 stop
 ```

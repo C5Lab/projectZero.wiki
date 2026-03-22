@@ -23,12 +23,12 @@ Extra feature: If the owner reboots the router frustrated by the deauth attacks,
 
 ## Commands Workflow
 
-1. Scan and select networks (first selected network becomes clone SSID):
+1. Prepare targets (first selected network becomes clone SSID):
 ```bash
 scan_networks
 select_networks 1 2
 ```
-2. Select captive portal HTML from SD:
+2. Prepare captive portal HTML:
 ```bash
 list_sd
 select_html 1
@@ -41,6 +41,7 @@ start_evil_twin
 ```text
 AP: Client connected - MAC: ...
 Password received: ...
+Wi-Fi: connected to SSID='...' with password='...'
 Password verified!
 ```
 5. Stop attack:

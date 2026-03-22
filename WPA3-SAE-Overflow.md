@@ -15,7 +15,7 @@ Flood a single AP with SAE Commit frames using random MAC addresses. Existing co
 
 ## Commands Workflow
 
-1. Scan and pick exactly one WPA3 target:
+1. Prepare exactly one WPA3 target:
 ```bash
 scan_networks
 select_networks 1
@@ -24,11 +24,15 @@ select_networks 1
 ```bash
 sae_overflow
 ```
-3. Keep running until desired effect is reached, then stop:
+3. Monitor effect:
+```text
+Observe that new client associations fail while the attack is active.
+```
+4. Stop attack:
 ```bash
 stop
 ```
-4. Optional validation:
+5. Optional validation:
 ```text
 Capture with Wireshark and inspect SAE commit flood behavior.
 ```

@@ -6,7 +6,7 @@
 
 ## Blackout Attack
 
-Unleash chaos on all detected networks — send constant deauth loop to all the networks around you. Periodic re-scan is triggered every 5 minutes for full area blackout.
+Unleash chaos on all detected networks — send constant deauth loop to all the networks around you. Periodic re-scan is triggered every 3 minutes for full area blackout.
 
 **Command:**  
 ```bash
@@ -29,17 +29,26 @@ start_sniffer_dog
 
 ## Commands Workflow
 
-1. Run full-area blackout:
+1. Start one mode:
 ```bash
 start_blackout
-```
-2. Or run targeted sniffer-dog mode:
-```bash
+# or
 start_sniffer_dog
+```
+2. Monitor output:
+```text
+[SnifferDog #N] DEAUTH sent: AP=... -> STA=... (Ch=..., RSSI=...)
 ```
 3. Stop current running mode:
 ```bash
 stop
+```
+4. Optional mode switch (always stop first):
+```bash
+stop
+start_blackout
+# or
+start_sniffer_dog
 ```
 
 ---

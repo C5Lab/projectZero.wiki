@@ -16,19 +16,23 @@ Use only in controlled and authorized environments.
 
 ## Commands Workflow
 
-1. Start beacon spam with inline SSIDs:
-```bash
-start_beacon_spam "Free WiFi" "Airport Lounge" "Cafe Guest"
-```
-2. Stop attack:
-```bash
-stop
-```
-3. Optional workflow using saved SSID list on SD:
+1. Prepare SSID source (optional when using inline SSIDs):
 ```bash
 list_ssids
 add_ssid FreeAirportWiFi
 remove_ssid 2
+```
+2. Start attack:
+```bash
+start_beacon_spam "Free WiFi" "Airport Lounge" "Cafe Guest"
+# or
 start_beacon_spam_ssids
+```
+3. Monitor startup marker:
+```text
+Beacon spam started. Use 'stop' to end.
+```
+4. Stop attack:
+```bash
 stop
 ```

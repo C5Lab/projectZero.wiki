@@ -24,7 +24,7 @@ That's all folks ;)
 
 ## Commands Workflow
 
-1. Scan and optionally select one or more targets:
+1. Prepare targets (optional):
 ```bash
 scan_networks
 select_networks 1
@@ -51,4 +51,4 @@ stop
 ## Limitations
 
 Yes yes this is only WPA/2 not WPA3 !  
-If we have already pcap on SD /lab/handshake/*ssid* this network will be skipped until file exist.
+If a PCAP for the same SSID already exists in `/sdcard/lab/handshakes/`, this network will be skipped until the file is removed.

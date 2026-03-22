@@ -2,7 +2,7 @@
 
 ## Why do you need this
 
-This feature allows you to quickly set up a new Wifi network by entering its name, for example 'Free Airline Wifi'. When user connects, phishing portal is presented from HTML file asking to log in using for example FB credentials. These are logged into PORTAL.TXT file on sd card and presented on flipper screen.
+This feature allows you to quickly set up a new Wi-Fi network by entering its name, for example 'Free Airline Wifi'. When user connects, phishing portal is presented from HTML file asking to log in using for example FB credentials. These are logged into `portals.txt` on SD card and presented on flipper screen.
 
 ## How does it work
 
@@ -11,7 +11,7 @@ When victim connects, operator will see entered credentials on the flipper scree
 
 ## Commands Workflow
 
-1. Pick portal HTML file from SD:
+1. Prepare portal HTML:
 ```bash
 list_sd
 select_html 1
