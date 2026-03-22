@@ -1,37 +1,47 @@
-<img width=100% height=auto alt="cyberpunk-banner" src="https://github.com/user-attachments/assets/c05ece60-3eae-4cda-9391-f18aaea51b0a" />
+# ProjectZero – ESP32-C5 + Flipper Zero
+is an offensive and research framework for ESP32-C5 with Flipper Zero integration.
 
+> **Hybrid Wi-Fi Offensive & Research Framework**  
+> Evil Twin • WPA3 SAE Overflow • Handshake Capture • Beacon Spam • Wardriving • Sniffer • Karma  
+> Powered by **ESP32-C5** | Optional control via **Flipper Zero**
 
-# 🕸️ **ProjectZero** — *Welcome to the Lab5 Hub* 🕸️
+ProjectZero is a modular Wi-Fi offensive and research toolkit for **ESP32-C5** platforms.
 
----
-
-## 🟧 **Project Goal**
-
-`Hybrid Evil Twin + WPA3 Overflow + Wardriving for ESP32-C5 & Flipper Zero.`  
-A tool for hackers, thinkers and cyberpunks.  
-*Unleash the power. Stay hidden. Rule the waves.*
-
----
-
-## ✨ **Features**
-
-|      | Attack             | Description                                                          |
-|:----:|--------------------|---------------------------------------------------------------------|
-| ⚡️   | Deauthentication   | Multi-channel, 5GHz support, ultra-fast.                            |
-| 👾   | Evil Twin          | Captive portal, credential capture, verify-password, Flipper app.    |
-| 👾   | Phishing portal    | Captive portal on the go with credentials capture.                   |
-| 🔥   | WPA3 SAE Overflow  | DDoS for routers, commit frame flood, kills new connections.         |
-| 📡   | Wardriving         | GPS, SD logging, WiGLE format, auto network discovery.               |
-| 🛰️   | Sniffer            | Passive listener: AP ⇄ STA, probes, connection insight.              |
-| 🕵️   | Blackout/SnifferDog| Perpetual attack mode, deauth neighbors, probe hunting.              |
-| ✅   | Whitelist          | Exclude safe networks from all-out chaos.                            |
-| 🦾   | Karma Attack       | Clone probe requests, social engineer at scale.                      |
+⚠️ **Core firmware and attack logic remain unchanged.**  
+Interface and control workflow depend on your selected hardware path.
 
 ---
 
-## 🟧 **Quick Navigation**
+## 🚀 Features
 
-| 🏠 Home | [ESP32-C5 CLI](./ESP32-C5-CLI) | [Evil Twin](./Evil_Twin) | [Phishing Portal](./Captive-Phishing-Portal) | [WPA3 SAE Overflow](./WPA3_SAE_Overflow) | [Wardriving](./Wardriving) | [Sniffer](./Sniffer) | [Blackout & SnifferDog](./Blackout_SnifferDog) | [Whitelist](./Whitelist) | [Karma Attack](./KarmaAttack) | [Flashing](./Flashing) | [Flipper Zero](./FlipperZero) | [FAQ](./FAQ) |
-|:-------:|:------------------------------:|:------------------------:|:------------------------:|:-----------------------------------------:|:--------------------------:|:-------------------:|:-----------------------------:|:------------:|:---------------------:|:--------------:|:-------------------------:|:-------:|
+| Attack | Name | Description |
+|------|------|-------------|
+| ⚡️ | **Deauthentication** | Multi-channel deauth, 5GHz support, ultra-fast |
+| 👾 | **Evil Twin** | Fake AP, captive portal, credential capture, password verify |
+| 👾 | **Phishing Portal** | Portable captive portal with live credential harvesting |
+| 🔥 | **WPA3 SAE Overflow** | Commit frame flood, router DDoS, blocks new connections |
+| 🤝 | **Handshake Capture** | WPA handshake capture with validation and automatic PCAP save |
+| 📢 | **Beacon Spam** | Fake SSID broadcasting, including launch from saved SSID lists |
+| 🛜 | **Rogue AP** | WPA2 rogue access point with captive portal and credential collection |
+| 📡 | **Wardriving** | GPS logging, SD storage, WiGLE-compatible format |
+| 🛰️ | **Sniffer** | Passive listener: AP ⇄ STA, probes, connection insight |
+| 🕵️ | **Blackout / SnifferDog** | Persistent chaos mode, probe hunting |
+| 🦾 | **Karma Attack** | Clone probe requests, automated social engineering |
+| 📁 | **PCAP Capture** | Radio/network packet capture to SD card for later analysis |
 
 ---
+
+## 🧭 Wiki Navigation
+
+- ⚔️ **[Attacks](Attacks)** – detailed attack documentation
+- ⚙️ **[ESP32-C5 CLI](ESP32-C5-CLI)** – command-line workflow and control
+- 🔌 **[Flashing](Flashing)** – firmware installation & setup
+- 📱 **[Flipper Zero](FlipperZero)** – companion workflow and controls
+- ❓ **[FAQ](FAQ)** – common issues and troubleshooting
+
+---
+
+## 🛡️ Disclaimer
+
+ProjectZero is an **offensive security research tool**.  
+Use it only on networks you own or are authorized to test.
