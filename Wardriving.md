@@ -20,15 +20,6 @@ Waiting for GPS fix...
 GPS fix obtained: ...
 Logged N networks to /sdcard/lab/wardrives/...
 ```
-3. Stop wardrive:
-```bash
-stop
-```
-4. Optional promiscuous mode:
-```bash
-start_wardrive_promisc
-stop
-```
 
 ---
 
