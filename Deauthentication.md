@@ -13,3 +13,27 @@ ProjectZero deauthentication mode sends targeted deauth frames across selected c
 ## Notes
 
 Use only on networks you own or are authorized to test.
+
+## Commands Workflow
+
+1. Scan and select targets:
+```bash
+scan_networks
+select_networks 1 2
+```
+2. Start attack:
+```bash
+start_deauth
+```
+3. Stop attack:
+```bash
+stop
+```
+4. Optional targeted mode (specific client MACs):
+```bash
+select_networks 1
+select_stations AA:BB:CC:DD:EE:FF
+start_deauth
+stop
+unselect_stations
+```
