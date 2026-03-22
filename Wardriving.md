@@ -1,14 +1,14 @@
 <img width=100% height=auto alt="cyberpunk-banner" src="https://github.com/user-attachments/assets/c05ece60-3eae-4cda-9391-f18aaea51b0a" />
 
 
-# 🚗 **Wardriving Module — Trace the Neon Grid** 🚗
+# 🚗 **Wardriving** 🚗
 
 ---
 
 ## Objective
 
 Drive through the city. Discover, map, and log every available network.  
-GPS-based logging in **WiGLE** format for cyber explorers and analysts.
+GPS-based logging in **WiGLE** format for net explorers and analysts.
 
 ---
 
