@@ -37,11 +37,14 @@ Interface and control workflow depend on your selected hardware path.
 
 <img width="562" height="180" alt="Zrzut ekranu 2026-03-22 o 11 11 58" src="https://github.com/user-attachments/assets/99667a89-bbd3-4163-abd7-e13fe8c8dfdf" />
 
-- `htmls/` – captive portal HTML templates used by Evil Twin / Portal / Rogue AP flows.
-- `whitelist.txt` – networks listed here are skipped during Wi-Fi attacks.
-- `ssids.txt` – SSID name list used by Beacon Spam menu mode.
-- `oui_wifi.bin` – vendor database package used for Wi-Fi vendor decode.
-- `wpa-sec.txt` – stored WPA-SEC API key used for handshake uploads.
+- `/lab/htmls/` – captive portal HTML templates used by Evil Twin / Portal / Rogue AP flows.
+- `/lab/white.txt` - whitelist BSSIDs (colon or dash separated) respected by Blackout and Sniffer Dog.
+- `/lab/wardrives/wXXXX.log` - Wigle-compatible wardrive logs incremented automatically.
+- `/lab/wigle.txt` - WiGLE API credentials loaded on boot in format api_name:api_token (single line, no quotes), e.g. your_wigle_user:your_wigle_api_token.
+- `/lab/htmls/*.html` - captive portal templates discovered by list_sd.
+- `/lab/portals.txt` - persistent CSV-like log of every POST field the captive portal receives.
+- `/lab/ssids.txt` - SSID name list used by Beacon Spam menu mode.
+- `/lab/oui_wifi.bin` - vendor lookup table streamed on demand.
 
 ---
 
