@@ -20,7 +20,7 @@ Interface and control workflow depend on your selected hardware path.
 | 👾 | **[Evil Twin](Evil-Twin)** | Fake AP, captive portal, credential capture, password verify |
 | 👾 | **[Phishing Portal](Phishing-Portal)** | Portable captive portal with live credential harvesting |
 | 🔥 | **[WPA3 SAE Overflow](WPA3-SAE-Overflow)** | Commit frame flood, router DDoS, blocks new connections |
-| 🤝 | **[Handshake Capture](Handshake-Capture)** | WPA handshake capture with validation and automatic PCAP save |
+| 🤝 | **[Handshaker](Handshaker)** | WPA handshake capture with validation and automatic PCAP save |
 | 📢 | **[Beacon Spam](Beacon-Spam)** | Fake SSID broadcasting, including launch from saved SSID lists |
 | 🛜 | **[Rogue AP](Rogue-AP)** | WPA2 rogue access point with captive portal and credential collection |
 | 📡 | **[Wardriving](Wardriving)** | GPS logging, SD storage, WiGLE-compatible format |
