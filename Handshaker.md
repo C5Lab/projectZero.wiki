@@ -22,6 +22,33 @@ Click Right to jump in to attack selection:
 That's all folks ;)
 <img src="https://github.com/user-attachments/assets/50147c18-9d7c-4e43-ba7c-20b3fc58c3af" width="900" alt="Wrap-up" />
 
-# Limitation's:
+## Commands Workflow
+
+1. Scan and optionally select one or more targets:
+```bash
+scan_networks
+select_networks 1
+```
+2. Start handshake capture:
+```bash
+start_handshake
+```
+3. Monitor output for successful capture:
+```text
+HANDSHAKE IS COMPLETE AND VALID
+PCAP saved: /sdcard/lab/handshakes/...
+Complete 4-way handshake saved for SSID: ...
+```
+4. Optional manual save trigger:
+```bash
+save_handshake
+```
+5. Stop capture:
+```bash
+stop
+```
+
+## Limitations
+
 Yes yes this is only WPA/2 not WPA3 !  
 If we have already pcap on SD /lab/handshake/*ssid* this network will be skipped until file exist.
