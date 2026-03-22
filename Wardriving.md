@@ -12,14 +12,27 @@ GPS-based logging in **WiGLE** format for cyber explorers and analysts.
 
 ---
 
-## ⚙️ How to Operate
+## Commands Workflow
 
-1. Power up device & ensure GPS is connected.
-2. Use CLI command:
+1. Standard wardrive:
 ```bash
 start_wardrive
 ```
-3. Wait for GPS fix — only then data logging will begin.
+2. Wait for GPS lock and logging messages:
+```text
+Waiting for GPS fix...
+GPS fix obtained: ...
+Logged N networks to /sdcard/lab/wardrives/...
+```
+3. Stop wardrive:
+```bash
+stop
+```
+4. Optional promiscuous mode:
+```bash
+start_wardrive_promisc
+stop
+```
 
 ---
 
