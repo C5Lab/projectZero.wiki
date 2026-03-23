@@ -35,7 +35,7 @@ Interface and control workflow depend on your selected hardware path.
 
 ## 💾 SD Card Files
 
-<img width="562" height="180" alt="Zrzut ekranu 2026-03-22 o 11 11 58" src="https://github.com/user-attachments/assets/99667a89-bbd3-4163-abd7-e13fe8c8dfdf" />
+<img width="672" height="170" alt="Zrzut ekranu 2026-03-23 o 12 35 25" src="https://github.com/user-attachments/assets/3e7191e1-b3de-4179-8e02-f3f7e50fb8fc" />
 
 - `/lab/htmls/` – captive portal HTML templates used by Evil Twin / Portal / Rogue AP flows.
 - `/lab/white.txt` - whitelist BSSIDs (colon or dash separated) respected by Blackout and Sniffer Dog.
