@@ -43,7 +43,7 @@ Interface and control workflow depend on your selected hardware path.
 - `/lab/wigle.txt` - WiGLE API credentials loaded on boot in format api_name:api_token (single line, no quotes), e.g. your_wigle_user:your_wigle_api_token.
 - `/lab/htmls/*.html` - captive portal templates discovered by list_sd.
 - `/lab/portals.txt` - persistent CSV-like log of every POST field the captive portal receives.
-- `/lab/ssids.txt` - SSID name list used by Beacon Spam menu mode.
+- `/lab/ssid.txt` - SSID name list used by Beacon Spam menu mode.
 - `/lab/oui_wifi.bin` - vendor lookup table streamed on demand.
 
 ---
