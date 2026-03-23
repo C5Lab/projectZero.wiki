@@ -1,6 +1,6 @@
 <img width=100% height=auto alt="cyberpunk-banner" src="https://github.com/user-attachments/assets/c05ece60-3eae-4cda-9391-f18aaea51b0a" />
 
-# ❓ **FAQ & Troubleshooting — Cyberpunk Survival Guide** ❓
+# ❓ **FAQ & Troubleshooting** ❓
 
 ---
 
