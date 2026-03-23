@@ -35,7 +35,7 @@ Interface and control workflow depend on your selected hardware path.
 
 ## 💾 SD Card Files
 
-<img width="672" height="170" alt="Zrzut ekranu 2026-03-23 o 12 35 25" src="https://github.com/user-attachments/assets/3e7191e1-b3de-4179-8e02-f3f7e50fb8fc" />
+<img width="674" height="173" alt="Zrzut ekranu 2026-03-23 o 13 00 50" src="https://github.com/user-attachments/assets/0de82038-5b5e-4c24-b282-78f420229dd0" />
 
 - `/lab/htmls/` – captive portal HTML templates used by Evil Twin / Portal / Rogue AP flows.
 - `/lab/white.txt` - whitelist BSSIDs (colon or dash separated) respected by Blackout and Sniffer Dog.
@@ -43,7 +43,7 @@ Interface and control workflow depend on your selected hardware path.
 - `/lab/wigle.txt` - WiGLE API credentials loaded on boot in format api_name:api_token (single line, no quotes), e.g. your_wigle_user:your_wigle_api_token.
 - `/lab/htmls/*.html` - captive portal templates discovered by list_sd.
 - `/lab/portals.txt` - persistent CSV-like log of every POST field the captive portal receives.
-- `/lab/ssid.txt` - SSID name list used by Beacon Spam menu mode.
+- `/lab/ssids.txt` - SSID name list used by Beacon Spam menu mode.
 - `/lab/oui_wifi.bin` - vendor lookup table streamed on demand.
 
 ---
