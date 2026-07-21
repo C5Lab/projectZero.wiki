@@ -35,15 +35,16 @@ Interface and control workflow depend on your selected hardware path.
 
 ## 💾 SD Card Files
 
-<img width="668" height="170" alt="Zrzut ekranu 2026-03-23 o 21 12 53" src="https://github.com/user-attachments/assets/703aa4df-26a9-4e87-8a41-9d75bf3e88a3" />
+<img width="673" height="280" alt="Zrzut ekranu 2026-07-21 o 14 34 06" src="https://github.com/user-attachments/assets/f69ca9b1-f709-4344-ac5a-bf3b52df3787" />
 
+- `/lab/home.txt` - saved home networks for automatically upload wardrive data when you come home.
 - `/lab/htmls/` – captive portal HTML templates used by Evil Twin / Portal / Rogue AP flows.
 - `/lab/white.txt` - whitelist BSSIDs (colon or dash separated) respected by Blackout and Sniffer Dog.
 - `/lab/wardrives/wXXXX.log` - Wigle-compatible wardrive logs incremented automatically.
 - `/lab/wigle.txt` - WiGLE API credentials loaded on boot in format api_name:api_token (single line, no quotes), e.g. your_wigle_user:your_wigle_api_token.
-- `/lab/htmls/*.html` - captive portal templates discovered by list_sd.
+- `/lab/wdgwars.txt` - Watch Dog Go: Wars API key
 - `/lab/portals.txt` - persistent CSV-like log of every POST field the captive portal receives.
-- `/lab/ssid.txt` - SSID name list used by Beacon Spam menu mode.
+- `/lab/ssids.txt` - SSID name list used by Beacon Spam menu mode.
 - `/lab/oui_wifi.bin` - vendor lookup table streamed on demand.
 
 ---
