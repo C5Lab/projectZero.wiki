@@ -46,6 +46,7 @@ Interface and control workflow depend on your selected hardware path.
 - `/lab/portals.txt` - persistent CSV-like log of every POST field the captive portal receives.
 - `/lab/ssids.txt` - SSID name list used by Beacon Spam menu mode.
 - `/lab/oui_wifi.bin` - vendor lookup table streamed on demand.
+- `/lab/home.txt` - saved home Wi‑Fi networks used to automatically upload wardrive data when the device detects that you are home. Format: `"SSID", "password", "BSSID"`; BSSID is optional.
 
 ---
 
